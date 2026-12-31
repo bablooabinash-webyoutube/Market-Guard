@@ -1,0 +1,26 @@
+# --- Secrets & API keys (NEVER commit these to GitHub!) ---
+.env
+.env.*
+.streamlit/secrets.toml
+*.key
+*.pem
+
+# --- Python cache & virtual environments ---
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+
+# --- OS & editor clutter ---
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.log
+
+# --- Local archives & scratch notebooks ---
+*.zip
+*.ipynb

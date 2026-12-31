@@ -1,0 +1,23 @@
+# MarketGuard exact pinned dependencies
+# Pinned to the exact tested versions so everyone gets the same results.
+
+# Data & math
+pandas==3.1.2
+numpy==2.5.5
+yfinance==1.9.0
+scipy==1.18.1
+joblib==1.6.0
+
+# Machine learning (models & honest evaluation)
+scikit-learn==1.10.0
+lightgbm==4.7.0
+
+# Dashboard & charts
+streamlit==1.69.0
+matplotlib==3.11.2
+
+# Safe AI explanation (optional at runtime; fallback works without API key)
+google-genai==3.12.0
+
+# Automated tests
+pytest==9.2.0
